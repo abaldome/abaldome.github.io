@@ -790,7 +790,7 @@ print(classification_report(y_test, y_pred))
 
 ---
 ## 5. Visualization
-**── Plot 1: Confusion Matrix ──────────────────────────────────────────────────**
+**── Plot 1: Confusion Matrix ─────────────────────────────────────────**
 
 The confusion matrix below illustrates how well our Random Forest (RF) classifier was able to correctly predict `Fatal` and `Non-Fatal` crashes on the test dataset. Our RF model correctly classified almost all Non-Fatal crashes as Non-Fatal (precision), but only correctly classified ~81% of all Non-Fatal crashes (recall).
 
