@@ -362,7 +362,7 @@ plt.show()
 
 
     
-![png](checkpoint3_files/checkpoint3_8_0.png)
+![png](checkpoint3_8_0.png)
     
 
 
@@ -473,13 +473,13 @@ plt.show()
 
 
     
-![png](checkpoint3_files/checkpoint3_12_0.png)
+![png](checkpoint3_12_0.png)
     
 
 
 
     
-![png](checkpoint3_files/checkpoint3_12_1.png)
+![png](checkpoint3_12_1.png)
     
 
 
@@ -652,7 +652,7 @@ plt.show()
 
 
     
-![png](checkpoint3_files/checkpoint3_16_0.png)
+![png](checkpoint3_16_0.png)
     
 
 
@@ -816,7 +816,7 @@ ConfusionMatrixDisplay.from_estimator(rf, X_test, y_test, display_labels=["Non-F
 
 
     
-![png](checkpoint3_files/checkpoint3_26_1.png)
+![png](checkpoint3_26_1.png)
     
 
 
@@ -848,7 +848,7 @@ plt.barh(rf_df["Features"].tail(15), rf_df["Importance"].tail(15), color="darkbl
 
 
     
-![png](checkpoint3_files/checkpoint3_28_1.png)
+![png](checkpoint3_28_1.png)
     
 
 
@@ -871,7 +871,7 @@ RocCurveDisplay.from_estimator(rf, X_test, y_test, name="Random Forest")
 
 
     
-![png](checkpoint3_files/checkpoint3_30_1.png)
+![png](checkpoint3_30_1.png)
     
 
 
