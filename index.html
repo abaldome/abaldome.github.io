@@ -7825,12 +7825,12 @@ a.anchor-link {
 <tr>
 <td>Arlan Baldomero</td>
 <td>F, G</td>
-<td>Created the feature importance bar chart. Provided the explanation of results and insights that go along with each plot. Created the Final Tutorial GitHub Page</td>
+<td>Created the feature importance bar chart. Provided the explanation of results and insights that go along with each plot. Helped create github tutorial.</td>
 </tr>
 <tr>
 <td>Jadah Malloy</td>
-<td>F, H</td>
-<td>[TODO: 1–2 sentences describing specific contributions]</td>
+<td>F, G, H</td>
+<td>Helped with visualization creation, final result analysis and conclusion. Also created final tutorial and polished throughout the notebook.</td>
 </tr>
 </tbody>
 </table>
@@ -9074,14 +9074,11 @@ from Section 4 — use those directly below.</p>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <hr/>
-<h2 id="6.-Insights-and-Conclusions">6. Insights and Conclusions<a class="anchor-link" href="#6.-Insights-and-Conclusions">¶</a></h2><p><strong>[TODO: Write 3–5 paragraphs addressing the points below. Delete these prompts when done.]</strong></p>
-<ul>
-<li><strong>Answer your research questions</strong>: What did the ML model reveal about which factors predict crash fatality? Did the results confirm or surprise you relative to the EDA findings?</li>
-<li><strong>Model performance</strong>: How well did the model perform (accuracy, precision, recall, AUC)? What are the limitations? (class imbalance, missing data, feature gaps)</li>
-<li><strong>Real-world implications</strong>: What should city planners, law enforcement, or drivers take away? Are there specific boroughs, vehicle types, or times of day that warrant targeted intervention?</li>
-<li><strong>Future work</strong>: What would you do with more time? (more features, deep learning, spatial analysis with <code>geopandas</code>, time-series forecasting, etc.)</li>
-<li><strong>Informed reader check</strong>: After reading this tutorial, does a reader unfamiliar with NYC traffic data now understand the problem, the data, and the findings? Would a data-science-literate reader learn something new?</li>
-</ul>
+<h2 id="6.-Insights-and-Conclusions">6. Insights and Conclusions<a class="anchor-link" href="#6.-Insights-and-Conclusions">¶</a></h2><p>Overall, the Random Forest model showed that fatal crash risk can be predicted better than random guessing, but the problem is still difficult because fatal crashes are extremely rare compared to non-fatal crashes. The most important features in the model were mainly related to injury counts, time of day, borough, vehicle type, and contributing factors. This makes sense because crashes involving injuries or certain high-risk conditions are more likely to be connected to severe outcomes. The machine learning results also supported some of the EDA findings, especially the idea that vehicle type and time-related patterns matter for crash outcomes.</p>
+<p>The model's accuracy may look strong at first, but accuracy is not the best metric for this project because the dataset is highly imbalanced. Since most crashes are non-fatal, a model can get high accuracy even if it misses many fatal crashes. For that reason, the confusion matrix, recall for the fatal class, and ROC-AUC are more useful than accuracy alone. The Random Forest used <code>class_weight="balanced"</code>, which helps the model pay more attention to the rare fatal-crash class, but the model still has limitations because there are so few fatal examples to learn from.</p>
+<p>The results suggest that city planners and traffic-safety officials should focus less on crash count alone and more on crash severity. Some intersections or areas may have many crashes but not necessarily a higher fatality rate per crash. Instead, the model points toward a combination of factors, such as vehicle type, contributing cause, borough, time of day, and injury-related variables, as more useful for identifying higher-risk crashes. This could help guide targeted safety improvements, public-awareness campaigns, enforcement, or infrastructure changes in locations and situations where fatality risk is higher.</p>
+<p>There are also important limitations. The dataset has missing values in several location, vehicle, and contributing-factor columns, and the model only uses a limited set of features. Some useful information, such as weather, lighting, road design, traffic speed, traffic volume, exact intersection geometry, and emergency-response time, is not included in the model. Also, because this is observational crash data, the model can show patterns and associations, but it cannot prove that a feature directly causes fatal crashes.</p>
+<p>With more time, I would improve the project by adding spatial analysis with latitude and longitude, possibly using <code>geopandas</code> to map fatal-crash hot spots more precisely. I would also test other models, tune the Random Forest more carefully, compare different class-imbalance methods, and add outside data such as weather, speed limits, road type, and traffic volume. After reading this tutorial, a reader should understand the main problem, how the NYC crash data was cleaned and analyzed, what the model found, and why predicting fatal crashes is challenging but useful for real-world traffic safety.</p>
 </div>
 </div>
 </div>
